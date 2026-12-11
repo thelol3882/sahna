@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" width="100%" alt="sahna (сахна, sakh-NAH): Kazakh for stage">
+</picture>
+
 # sahna
 
 sahna is a Claude skill and a toolkit for animated web presentations (React, Vite, TypeScript, Tailwind v4 and GSAP) that look like a product launch page instead of slides. *Sahna* means "stage" in Kazakh.
